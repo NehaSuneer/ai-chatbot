@@ -31,7 +31,7 @@ module.exports = async (req, res) => {
         Authorization: `Bearer ${process.env.GROQ_API_KEY}`,
       },
       body: JSON.stringify({
-        model: "llama-3.3-70b-versatile", // change if Groq retires it
+        model: "openai/gpt-oss-20b", // change if Groq retires it
         messages: [
           { role: "system", content: "You are a friendly, helpful assistant." },
           ...messages.slice(-20), // only the last 20 messages
